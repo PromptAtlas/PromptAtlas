@@ -1,0 +1,1 @@
+export const labTools=[["prompts","Prompt Playground","Débutant","Écrivez, analysez et comparez vos prompts."],["agents","Constructeur d’agents","Intermédiaire","Réglez rôle, outils et limites, puis simulez."],["workflows","Constructeur de workflows","Intermédiaire","Assemblez des blocs et suivez chaque étape."]];

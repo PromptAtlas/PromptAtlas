@@ -5,8 +5,6 @@ export const prompts:Prompt[]=[
 p("clear-email","Écrire un e-mail clair",categories[0],"Transformez vos notes en message poli.","Rédige un e-mail court et cordial à [destinataire] sur [sujet] à partir de ces notes : [notes]. Termine par une demande claire."),
 p("explain-simply","Expliquer simplement",categories[1],"Comprenez une idée difficile pas à pas.","Explique [sujet] à un grand débutant avec un exemple du quotidien, puis pose-moi deux questions pour vérifier que j’ai compris."),
 p("plan-my-day","Organiser ma journée",categories[2],"Transformez une liste en programme réaliste.","Voici mes tâches : [tâches]. J’ai [nombre] heures. Classe-les par priorité, estime leur durée et ajoute des pauses."),
-p("customer-profile","Esquisser un profil client",categories[3],"Décrivez à qui sert votre produit.","Je vends [produit]. Décris trois types de clients possibles, leurs besoins et les questions à poser à de vraies personnes.",true,"Intermédiaire"),
-p("cozy-illustration","Illustration chaleureuse",categories[4],"Une scène douce pour un générateur d’images.","Un coin lecture près d’une fenêtre un soir de pluie, lumière douce, illustration en aplats, palette bleue et orange."),
 p("fix-my-bug","Corriger un bogue",categories[5],"Un débogage guidé.","Mon code devrait [objectif], mais [problème]. Code : [code]. Explique la cause probable et propose la plus petite correction."),
 p("weekly-meals","Idées de dîners",categories[6],"Cuisinez avec ce que vous avez.","Propose cinq dîners simples avec [ingrédients], sans [restrictions]. Ajoute une liste de courses.")];
 export const tools=[
